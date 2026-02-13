@@ -1,0 +1,109 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+.signup-box {
+  background: white;
+  width: 380px;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.signup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.close-btn {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.input-field:focus {
+  border-color: #ef4f5f;
+}
+
+
+.terms {
+  display: flex;
+  align-items: flex-start;
+  font-size: 12px;
+  margin-bottom: 15px;
+  gap: 8px;
+}
+
+.terms span {
+  color: #ef4f5f;
+  cursor: pointer;
+}
+
+
+.create-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #e8e8f7;
+  color: white;
+  font-size: 14px;
+  cursor: not-allowed;
+  margin-bottom: 15px;
+}
+
+
+.divider {
+  text-align: center;
+  margin: 10px 0;
+  color: gray;
+  font-size: 14px;
+}
+
+.google-btn {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.login-link {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+.login-link span {
+  color: #ef4f5f;
+  cursor: pointer;
+}
